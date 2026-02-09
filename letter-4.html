@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Love Letter 💌</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff4e78,#ff85a2);
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* Floating + Heartbeat + Glow Images */
+.top-right{
+  position:fixed;
+  top:10px;
+  right:10px;
+  width:250px;
+  border-radius:15px;
+  animation: heartBeat 2s infinite, glow 2s infinite, float 3s infinite;
+}
+
+.bottom-left{
+  position:fixed;
+  bottom:10px;
+  left:10px;
+  width:250px;
+  border-radius:15px;
+  animation: heartBeat 2.5s infinite, glow 3s infinite, float 4s infinite;
+}
+
+/* Animations */
+@keyframes heartBeat{
+  0%{transform:scale(1);}
+  25%{transform:scale(1.1);}
+  50%{transform:scale(1);}
+  75%{transform:scale(1.15);}
+  100%{transform:scale(1);}
+}
+
+@keyframes glow{
+  0%{box-shadow:0 0 5px pink;}
+  50%{box-shadow:0 0 25px hotpink;}
+  100%{box-shadow:0 0 5px pink;}
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+  100%{transform:translateY(0);}
+}
+
+/* Card */
+.card{
+  background:white;
+  padding:10px;
+  width:720px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,.3);
+  z-index:2;
+  animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(50px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+h1{color:#ff3366;}
+p{font-size:17px;}
+
+video{
+  width:30%;
+  border-radius:20px;
+  margin:15px 0;
+}
+
+button{
+  background:#ff3366; 
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor:pointer;  
+}
+
+/* Falling Hearts */
+.heart{
+  position:fixed;
+  top:-10px;
+  font-size:20px;
+  color:red;
+  animation: fall linear infinite;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh);
+    opacity:0;
+  }
+}
+
+/* Sparkles */
+.star{
+  position:fixed;
+  width:6px;
+  height:6px;
+  background:white;
+  border-radius:50%;
+  animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle{
+  0%{opacity:0;}
+  50%{opacity:1;}
+  100%{opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Corner Images -->
+<img src="C:\Users\nanil\OneDrive\Pictures\WhatsApp Image 2026-02-09 at 3.38.39 PM.jpeg" class="top-right">
+<img src= "C:\Users\nanil\OneDrive\Pictures\Screenshots\WhatsApp Image 2026-02-09 at 3.38.39 PM.jpeg"class="bottom-left">
+
+<!-- Main Card -->
+<div class="card">
+
+<h1>My Dear Lahari 💖</h1>
+
+<video controls>
+  <source src="C:\Users\nanil\OneDrive\Pictures\Camera Roll\WhatsApp Video 2026-02-09 at 9.45.20 PM.mp4" type="video/mp4">
+</video>
+
+<p>
+It was my birthday, and it became truly special because we spent it together. We went out and created so many beautiful memories in Guntur. You came straight from your college and reached at 4 PM, and that moment when we met made my day complete.
+As night fell, we went on a calm chill ride through the city. The cool the quiet roads, and being with you made everything feel magical. The most memorable moment of that night was when you rode my bike—it’s a moment I will always cherish in my heart.
+no matter how many times we fight, i am never going to stop loving you i will never give up on us. i will love you foverever. i want to spend my today, tomorrow, my entire life with you.💖🏍️
+</p>
+
+<button onclick="goBack()">Back 💕</button>
+
+</div>
+
+<script>
+function goBack(){
+  window.location.href="Untitled-2.html";
+}
+
+/* Falling Hearts */
+for(let i=0;i<25;i++){
+  let heart=document.createElement("div");
+  heart.innerHTML="💖";
+  heart.className="heart";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=3+Math.random()*5+"s";
+  document.body.appendChild(heart);
+}
+
+/* Sparkles */
+for(let i=0;i<40;i++){
+  let star=document.createElement("div");
+  star.className="star";
+  star.style.top=Math.random()*100+"vh";
+  star.style.left=Math.random()*100+"vw";
+  star.style.animationDelay=Math.random()*3+"s";
+  document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>

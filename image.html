@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Love Letter 💌</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff4e78,#ff85a2);
+  height: 100vh;
+  overflow: hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.top-rght{
+  position:fixed;
+  top:60px;
+  left:10px;
+  width:160px;
+  border-radius:15px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.bottom-left{
+  position:fixed;
+  top:10px;
+  right:10px;
+  width:120px;
+  border-radius:15px;
+  animation: float 4s ease-in-out infinite;
+}
+@keyframes float{
+  0%{ transform: translateY(0px); }
+  50%{ transform: translateY(-15px); }
+  100%{ transform: translateY(0px); }
+}
+
+.card{
+  background:white;
+  padding:25px;
+  width:340px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,.3);
+  z-index: 1;
+  animation: zoom 1s ease;
+}
+@keyframes zoom{
+  from{ transform:scale(0.7); opacity:0; }
+  to{ transform:scale(1); opacity:1; }
+}
+
+h1{color:#ff3366;}
+p{font-size:17px;}
+video{
+    width: 60%;
+    border-radius: 60px;
+    margin: 15px 0;
+}
+button{
+  background:#ff3366; 
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor: pointer;  
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>My Dear Lahari 💖</h1>
+
+<img src="C:\Users\nanil\OneDrive\Pictures\WhatsApp Image 2026-02-09 at 4.54.02 PM.jpeg" class="top-rght" alt="love Image 1">
+<img src="C:\Users\nanil\OneDrive\Pictures\WhatsApp Image 2026-02-09 at 4.54.03 PM.jpeg" class="bottom-left" alt="love Image 2">
+
+<video controls>
+  <source src="C:\Users\nanil\OneDrive\Pictures\WhatsApp Video 2026-02-09 at 4.54.05 PM.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
+
+<p>
+“This picture was taken at your home when I came there for the first time. I was very nervous that day. Your mom and dad had gone to the temple. It was my first time coming to your home, and it was a very special day in our lives. I still remember that day — October 9, 2024. It will always remain special in my heart.” 💖
+</p>
+
+<button onclick="goBack()">Back 💕</button>
+
+</div>
+
+<script>
+function goBack(){
+ window.location.href="Untitled-2.html";
+}
+</script>
+
+</body>
+</html>

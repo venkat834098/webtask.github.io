@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Love Letter 💌</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff4e78,#ff85a2);
+  height: 70vh;
+  overflow: hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.top-rght{
+  position:fixed;
+  top:60px;
+  left:10px;
+  width:160px;
+  border-radius:15px;
+  animation: heartBeat 2s infinite, glow 2s infinite;
+}
+
+.bottom-left{
+  position:fixed;
+  top:10px;
+  right:10px;
+  width:200px;
+  border-radius:15px;
+  animation: heartBeat 2.5s infinite, glow 3s infinite;
+}
+@keyframes heartBeat{
+  0%{ transform:scale(1); }
+  25%{ transform:scale(1.1); }
+  40%{ transform:scale(1); }
+  60%{ transform:scale(1.15); }
+  100%{ transform:scale(1); }
+}
+@keyframes glow{
+  0%{ box-shadow:0 0 5px pink; }
+  50%{ box-shadow:0 0 25px hotpink; }
+  100%{ box-shadow:0 0 5px pink; }
+}
+.card{
+  background:white;
+  padding:10px;
+  width:470px;
+  border-radius:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,.3);
+  z-index: 1;
+  animation: zoom 1s ease;
+}
+@keyframes glow{
+  0%{ box-shadow:0 0 5px pink; }
+  50%{ box-shadow:0 0 25px hotpink; }
+  100%{ box-shadow:0 0 5px pink; }
+}
+
+h1{color:#ff3366;}
+p{font-size:17px;}
+video{
+    width: 50%;
+    border-radius: 60px;
+    margin: 15px 0;
+}
+button{
+  background:#ff3366; 
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor: pointer;  
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>My Dear Lahari 💖</h1>
+
+<img src="C:\Users\nanil\OneDrive\Pictures\WhatsApp Image 2026-02-09 at 7.31.47 PM.jpeg" class="top-rght" alt="love Image 1">
+<img src="C:\Users\nanil\OneDrive\Pictures\WhatsApp Image 2026-02-07 at 3.09.46 PM.jpeg" class="bottom-left" alt="love Image 2">
+
+<video controls>
+  <source src="C:\Users\nanil\OneDrive\Pictures\WhatsApp Video 2026-02-09 at 7.31.47 PM.mp4" type="video/mp4">
+  Your browser does not support video.
+</video>
+
+<p>
+Our first date at Kondapalli Killa will always be one of the most beautiful memories of my life. That place became special because I was there with you. We walked together, laughed together, and shared moments that I will treasure forever. I still remember that magical day—May 5th, 2025—when I traveled with you, holding your hand and feeling like the luckiest person in the world.
+Every smile of yours, every word you spoke, and every moment we spent together is safely kept in my heart. Even today, when I close my eyes, I can see you in front of me and feel your presence beside me. You are my happiness, my comfort, my strength, and my forever love.
+No matter how many years pass, my love for you will only grow stronger. I promise to stand by you in every season of life, to care for you, and to love you more than yesterday and less than tomorrow.
+You are not just my love, you are my soul, my dream, and my destiny.
+I love you more than words can ever express 😘💖
+</p>
+
+<button onclick="goBack()">Back 💕</button>
+
+</div>
+
+<script>
+function goBack(){
+ window.location.href="Untitled-2.html";
+}
+</script>
+
+</body>
+</html>
